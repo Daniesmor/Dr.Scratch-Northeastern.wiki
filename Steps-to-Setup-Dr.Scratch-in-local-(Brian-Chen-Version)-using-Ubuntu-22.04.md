@@ -1,11 +1,14 @@
 Welcome to the Dr.Scratch-Northeastern wiki!
 ## *1. Actualizar versión de mysql.*
 En docker-compose.yml, cambiamos la versión de mysql a la 8.0.
+
+´´ yml
 `db:`
 ------->`image: mysql:8.0`
 		`container_name: drscratchv3_database`
 		`ports:`
 		`- "3306:3306"`
+´´
 
 Esto nos evitará problemas con algunos permisos de acceso:
 drscratchv3_database | 2024-01-24T19:48:33.953389Z 17 [Note] Access denied for user 'root'@'localhost' (using password: NO)
