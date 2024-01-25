@@ -1,6 +1,6 @@
 Welcome to the Dr.Scratch-Northeastern wiki!
-## *1. Actualizar versión de mysql.*
-En docker-compose.yml, cambiamos la versión de mysql a la 8.0.
+## *1. Update mysql version.*
+In docker-compose.yml, we change the mysql version to 8.0.
 
 ```yml
 `db:`
@@ -10,14 +10,14 @@ En docker-compose.yml, cambiamos la versión de mysql a la 8.0.
 		`- "3306:3306"`
 ```
 
-Esto nos evitará problemas con algunos permisos de acceso:
+This will avoid problems with some access permissions:
 drscratchv3_database | 2024-01-24T19:48:33.953389Z 17 [Note] Access denied for user 'root'@'localhost' (using password: NO)
 
 ==To address the 'root' authentication issue, I've upgraded the MySQL version to 8.0 in the 'docker-compose.yml' file. This adjustment resolves the problem of an empty password for the 'root' user during initialization.==
 
-## *2. Cambiar el healtchcheck de docker-compose.yml*
+## *2. Change the healtchcheck of docker-compose.yml*
 
-Este es el Healtcheck antiguo:
+This is the old healthcheck:
 ``` yml
 healthcheck:
 	test: "/usr/bin/mysql -u root -p status"
@@ -25,22 +25,22 @@ healthcheck:
 	retries: 10
 ```
 
-Cambiar healtcheck por este: 
+Change healtcheck to this one:
 ``` yml
 healthcheck:
 	test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
 	timeout: 40s
 	retries: 10
 ```
-### Explicación encontrada: 
-La razón por la cual el primer enfoque (`["CMD", "mysqladmin", "ping", "-h", "localhost"]`) funciona mientras que el segundo (`["CMD", "mysql", "-uroot", "-p${MYSQL_ROOT_PASSWORD}", "-e", "status"]`) no, podría deberse a las diferencias en la forma en que se realizan las verificaciones de healthcheck y cómo interactúan con el contenedor.
+### Explanation found: 
+The reason why the first approach (`["CMD", "mysqladmin", "ping", "-h", "localhost"]`) works while the second one (`["CMD", "mysql", "-uroot", "-p${MYSQL_ROOT_PASSWORD}", "-e", "status"]`) no, it could be due to differences in the way healthchecks are performed and how they interact with the container.
 
-La diferencia clave entre los dos comandos es que el primero utiliza `mysqladmin ping` para verificar la conexión al servidor MySQL, mientras que el segundo intenta ejecutar una consulta de estado directamente utilizando `mysql -uroot -p${MYSQL_ROOT_PASSWORD} -e status`.
+The key difference between the two commands is that the first uses `mysqladmin ping` to verify the connection to the MySQL server, while the second attempts to run a status query directly using `mysql -uroot -p${MYSQL_ROOT_PASSWORD} -e status` .
 
-==El comando `mysqladmin ping` es una forma común de verificar la conexión a un servidor MySQL. Este comando devuelve un resultado simple, lo que facilita su uso en un healthcheck. Por otro lado, el comando `mysql -uroot -p${MYSQL_ROOT_PASSWORD} -e status` intenta ejecutar una consulta más detallada (`status`) y puede requerir más recursos o configuraciones adicionales.==
+==The `mysqladmin ping` command is a common way to verify the connection to a MySQL server. This command returns a simple result, making it easy to use in a healthcheck. On the other hand, the `mysql -uroot -p${MYSQL_ROOT_PASSWORD} -e status` command attempts to run a more detailed query (`status`) and may require more resources or additional configurations.==
 
 
-## *3. Cambiar settings.py (Solo para Linux)*
+## *3. Change settings.py (Linux only)*
 
 ```python
 
@@ -60,31 +60,30 @@ La diferencia clave entre los dos comandos es que el primero utiliza `mysqladmin
 
 ```
 
-### Explicación encontrada:
+### Explanation found:
 
-`host.docker.internal` es una convención de nomenclatura especial proporcionada por Docker para permitir que los contenedores se comuniquen con servicios que se ejecutan en el host de la máquina donde se ejecuta Docker. Esta nomenclatura se utiliza para referenciar el host de la máquina principal desde dentro de un contenedor Docker.
+`host.docker.internal` is a special naming convention provided by Docker to allow containers to communicate with services running on the host of the machine where Docker is running. This nomenclature is used to reference the host of the main machine from within a Docker container.
 
-Cuando un contenedor Docker se inicia, se encuentra en un entorno aislado, y generalmente no puede acceder directamente a los servicios que se ejecutan en el host. Sin embargo, en algunos casos, es útil que un contenedor pueda comunicarse con servicios del host, como bases de datos, servidores web, etc.
+When a Docker container starts up, it is in an isolated environment, and generally cannot directly access services running on the host. However, in some cases, it is useful for a container to be able to communicate with host services, such as databases, web servers, etc.
 
-`host.docker.internal` se resuelve automáticamente a la dirección IP del host de la máquina. Esto significa que si configuras un contenedor para que use `host.docker.internal` como un nombre de host, se comunicará con el servicio correspondiente en el host de la máquina.
+`host.docker.internal` automatically resolves to the machine's host IP address. This means that if you configure a container to use `host.docker.internal` as a hostname, it will communicate with the corresponding service on the machine host.
 
-Por ejemplo, si tienes una base de datos MySQL ejecutándose en el host de tu máquina y un contenedor Docker que necesita acceder a esa base de datos, puedes configurar la conexión de la base de datos en el contenedor utilizando `host.docker.internal` como la dirección del servidor.
+For example, if you have a MySQL database running on the host of your machine and a Docker container that needs to access that database, you can configure the database connection to the container using `host.docker.internal` as the server address.
 
-**==Ten en cuenta que esta funcionalidad está disponible en plataformas que admiten esta convención, como Docker Desktop en sistemas operativos Windows y macOS. En entornos basados en Linux, esta funcionalidad puede no estar disponible o puede requerir configuraciones adicionales dependiendo de la distribución y la versión de Docker.==**
+**==Please note that this functionality is available on platforms that support this convention, such as Docker Desktop on Windows and macOS operating systems. In Linux-based environments, this functionality may not be available or may require additional configurations depending on the distribution and Docker version.==**
+
+On Linux operating systems, the `host.docker.internal` convention is not available directly as on Windows or macOS. However, there are alternatives you can use to achieve effective communication between containers and services on the host from a container. Here are some options:
 
 
-En sistemas operativos Linux, la convención `host.docker.internal` no está disponible directamente como en Windows o macOS. Sin embargo, hay alternativas que puedes utilizar para lograr una comunicación efectiva entre contenedores y servicios en el host desde un contenedor. Aquí hay algunas opciones:
-
-
-==**Usar el Nombre del Contenedor:** Si tus contenedores están en la misma red de Docker, puedes utilizar el nombre del contenedor como el host. Docker configura automáticamente la resolución de nombres para los contenedores dentro de la misma red.==
+==**Use Container Name:** If your containers are on the same Docker network, you can use the container name as the host. Docker automatically configures name resolution for containers within the same network.==
 
 ```python
-'HOST': 'nombre_del_contenedor',
+'HOST': 'container_name',
 ```
 
-==Asegúrate de que tus contenedores estén en la misma red de Docker para que puedan resolverse por nombre.==
+==Make sure your containers are on the same Docker network so they can be resolved by name.==
 
-## *4. Añadir variables a docker-compose.yml*
+## *4. Add variables to docker-compose.yml*
 
 ``` yml
 environment:
@@ -94,10 +93,10 @@ environment:
 	------> - MYSQL_PASSWORD=${DRSCRATCH_DATABASE_PASSWORD}
 ```
 
-Para ver el valor de las variables de entorno: `docker exec drscratchv3_database  env`
+To view the value of environment variables: `docker exec drscratchv3_database env`
 
 
-# Una vez hecho y comprobado lo anterior ya podemos inicializar el proyecto
+# Once the above is done and verified we can initialize the project
 
 Docker and docker-compose are required to deploy local environment. Type next commands:
 
