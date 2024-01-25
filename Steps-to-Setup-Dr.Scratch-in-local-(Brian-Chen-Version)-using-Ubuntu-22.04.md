@@ -96,3 +96,18 @@ environment:
 
 Para ver el valor de las variables de entorno: `docker exec drscratchv3_database  env`
 
+
+# Una vez hecho y comprobado lo anterior ya podemos inicializar el proyecto
+
+Docker and docker-compose are required to deploy local environment. Type next commands:
+
+
+```
+make build
+make start
+```
+
+
+
+
+
