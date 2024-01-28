@@ -5,7 +5,7 @@ Correct way to create a superuser:
 docker exec -it drscratchv3_django python manage.py createsuperuser
 ```
 
-**Explanation found:**
+**Some datails about TTY (-it):**
 
 Using `-it` (TTY interactive mode) may resolve the issue by allowing the command to run in an interactive environment.
 
