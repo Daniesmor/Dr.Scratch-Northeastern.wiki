@@ -1,4 +1,4 @@
-### **The unicodedata.normalize('NFKD', data) method performs Unicode text normalization. But what does that mean exactly?**
+**The unicodedata.normalize('NFKD', data) method performs Unicode text normalization. But what does that mean exactly?**
 
 When you work with text, especially in a globalized environment where users can enter text in different languages ​​and writing systems, you can find different ways to represent the same characters. For example, the letter "é" in Spanish might be represented differently in Unicode depending on how it is entered. It can be represented as a single Unicode character (U+00E9) or as a sequence of Unicode characters combining the letter "e" (U+0065) with the acute accent (U+0301).
 
