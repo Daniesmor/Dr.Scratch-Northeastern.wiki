@@ -1,0 +1,25 @@
+Examples for test the batch mode, you have to copy the urls into a txt file and then upload to the batch mode apart of Dr.Scratch.
+
+Batch example for average mastery **Developing**:
+https://scratch.mit.edu/projects/957967074/ 
+https://scratch.mit.edu/projects/747653991/
+https://scratch.mit.edu/projects/882093984/
+https://scratch.mit.edu/projects/953962827/
+https://scratch.mit.edu/projects/965221739/
+
+Batch example for average mastery **Master**:
+https://scratch.mit.edu/projects/957967074/
+https://scratch.mit.edu/projects/747653991/
+https://scratch.mit.edu/projects/882093984/
+https://scratch.mit.edu/projects/747653991/
+https://scratch.mit.edu/projects/747653991/
+
+Batch example for average mastery **Basic**:
+https://scratch.mit.edu/projects/948664627/
+https://scratch.mit.edu/projects/948664627/
+https://scratch.mit.edu/projects/948664627/
+https://scratch.mit.edu/projects/948664627/
+https://scratch.mit.edu/projects/948664627/
+https://scratch.mit.edu/projects/948664627/
+https://scratch.mit.edu/projects/948664627/
+https://scratch.mit.edu/projects/948664627/
