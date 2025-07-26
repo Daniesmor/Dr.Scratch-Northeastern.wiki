@@ -83,6 +83,6 @@ Example:
 
 # Related Resources
 
-- [📘 Technical Report – Default Mode (PDF)](../blob/main/documents/User_Guide_Default_Mode.pdf?raw=true)
+- [📘 User Guide – Default Mode (PDF)](../blob/main/documents/User_Guide_Default_Mode.pdf?raw=true)
 - 🎞️ Screencast coming soon
 
