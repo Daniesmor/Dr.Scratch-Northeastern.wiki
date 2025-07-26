@@ -61,8 +61,15 @@ Once the project is uploaded, the analysis is shown in a dashboard with:
 
 Example:
 
-> ![Vanilla Mode Screenshot](link-to-screenshot)  
-> ![Extended Mode Screenshot](link-to-screenshot)
+### 🖼️ Access from Main Page  
+![Default Mode Access](https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/images/Default-Main-Access.png?raw=true)
+
+### 🖼️ Vanilla Mode Dashboard  
+![Vanilla Mode Screenshot](https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/images/Vanille_Mode.png?raw=true)
+
+### 🖼️ Extended Mode Dashboard  
+![Extended Mode Screenshot](https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/images/Extended_Mode.png?raw=true)
+
 
 ---
 
