@@ -59,7 +59,7 @@ Once the project is uploaded, the analysis is shown in a dashboard with:
    - `Analyze my project` if you have uploaded an `.sb3` file.
 4. Review the evaluation scores from both modes (**Vanilla** or **Extended**) and feedback on bad habits.
 
-Example:
+🖼️ Example screenshots:
 ### Screenshot of the Access from Main Page
 <img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/Default-Main-Access.png?raw=true" width="500"/>  
 
