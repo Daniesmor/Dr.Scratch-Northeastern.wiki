@@ -49,7 +49,7 @@ Once the analysis is completed, you will receive an **email** with:
 
 🖼️ Example screenshots:
 ### Screenshot of the Access from Main Page
-<img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/Batch-main-access.png?raw=true" width="500"/>
+<img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/Batch-main.access.png?raw=true" width="500"/>
 
 ### Screenshot of the Message when using the Batch Mode
 <img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/ETA.png?raw=true" width="500"/>
