@@ -77,6 +77,6 @@ Example:
 
 # Related Resources
 
-- 📘 [Technical Report – Default Mode (PDF)](link-to-DefaultMode.pdf)
+- [📘 Technical Report – Default Mode (PDF)](../blob/main/documents/DefaultMode.pdf?raw=true)
 - 🎞️ Screencast coming soon
 
