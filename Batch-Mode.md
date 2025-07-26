@@ -48,13 +48,16 @@ Once the analysis is completed, you will receive an **email** with:
 6. Wait for the results via email.
 
 🖼️ Example screenshots:
-
+### Screenshot of the Access from Main Page
 <img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/Batch-main-access.png?raw=true" width="500"/>
 
+### Screenshot of the Message when using the Batch Mode
 <img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/ETA.png?raw=true" width="500"/>
 
+### Screenshot of the Email with the results of the Analysis
 <img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/mail.png?raw=true" width="500"/>
 
+### Screenshot of the CSV format
 <img src="https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/static/app/images/csv_exa.png?raw=true" width="500"/>
 
 ---
