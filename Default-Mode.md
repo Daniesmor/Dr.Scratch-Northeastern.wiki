@@ -1,6 +1,4 @@
-# Default Mode
-
-## What is it?
+# What is it?
 
 The **Default Mode** is the standard evaluation tool of Dr. Scratch. It assesses Scratch projects across several computational thinking dimensions and identifies common bad coding practices (bad smells). It is aimed at educators, students, and anyone interested in improving code quality and understanding key programming concepts through Scratch.
 
@@ -10,7 +8,7 @@ This mode includes two sub-modes:
 
 ---
 
-## Goals
+# Goals
 
 - Provide a **detailed project evaluation** using computational thinking dimensions.
 - Identify and report **bad habits** in Scratch projects.
@@ -19,9 +17,9 @@ This mode includes two sub-modes:
 
 ---
 
-## How it works
+# How it works
 
-### Project Upload
+## Project Upload
 
 There are two ways to submit a Scratch project:
 
@@ -30,7 +28,7 @@ There are two ways to submit a Scratch project:
 
 > Make sure your Scratch project is shared publicly if using a URL.
 
-### Result Visualization
+## Result Visualization
 
 Once the project is uploaded, the analysis is shown in a dashboard with:
 
@@ -52,7 +50,7 @@ Once the project is uploaded, the analysis is shown in a dashboard with:
 
 ---
 
-## Usage Example
+# Usage Example
 
 1. Go to the [Dr. Scratch Homepage](https://drscratch.org).
 2. Upload the project via URL or an `.sb3` file.
@@ -68,7 +66,7 @@ Example:
 
 ---
 
-## Tips & Notes
+# Tips & Notes
 
 - You can switch between **Vanilla** and **Extended** mode directly from the dashboard tab.
 - Use the **certificate** as a summary of progress for classroom or portfolio purposes.
@@ -77,7 +75,7 @@ Example:
 
 ---
 
-## Related Resources
+# Related Resources
 
 - 📘 [Technical Report – Default Mode (PDF)](link-to-DefaultMode.pdf)
 - 🎞️ Screencast coming soon
