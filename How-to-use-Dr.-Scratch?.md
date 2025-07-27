@@ -349,7 +349,7 @@ After upload, a detailed comparison dashboard is shown, with two main sections:
 
 ## Related Resources
 
-- [📘 Technical Report – Comparison Mode (PDF)](https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/documents/User_Guide_Comparison_Mode.pdf?raw=true)
+- [📘 User Guide – Comparison Mode (PDF)](https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/documents/User_Guide_Comparison_Mode.pdf?raw=true)
 - [🌐 Dr. Scratch Wiki - Comparison Mode](https://www.drscratch.org/learn/Modes/ComparisonMode/)
 - [🎞️ Video Tutorial – How to use Comparison Mode (YouTube)](https://www.youtube.com/watch?v=oFf727vgL44)
 
@@ -442,6 +442,6 @@ You can access the Recommender Assistant in two ways:
 
 ## Related Resources
 
-- [📘 Technical Report – Recommender Assistant (PDF)](https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/documents/User_Guide_Recommender_Assistant.pdf?raw=true)
+- [📘 User Guide – Recommender Assistant (PDF)](https://github.com/Daniesmor/Dr.Scratch-Northeastern/blob/main/documents/User_Guide_Recommender_Assistant.pdf?raw=true)
 - [🌐 Dr. Scratch Wiki - Recommender Assistant](https://www.drscratch.org/learn/Modes/RecommenderAssistant/)
 - [🎞️ Video Tutorial – How to use Recommender Assistant (YouTube)](https://www.youtube.com/watch?v=pTjitRVsM-s)
